@@ -8,8 +8,18 @@
 <h1 align="center">Plain Journal</h1>
 
 <p align="center">
-  A daily journal for people who want their diary in ordinary text files they
-  control: each day is one file, named by its date, in a folder you choose.
+  A daily journal that keeps each day as an ordinary text file, named by its
+  date, in a folder you choose.
+</p>
+
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-Proprietary-blue" alt="License: Proprietary"></a>
+  <a href="https://plaintxtoffice.com/apps/plain-journal/"><img src="https://img.shields.io/badge/platform-iOS-555555" alt="Platform: iOS"></a>
+</p>
+
+<p align="center">
+  <a href="docs/USER_MANUAL.md">User manual</a> ·
+  <a href="https://plaintxtoffice.com/apps/plain-journal/">Website</a>
 </p>
 <!-- rumdl-enable MD033 MD041 -->
 
@@ -17,15 +27,11 @@
 
 ## About
 
-Most journal apps keep your writing in their own database or an online
-account. Plain Journal saves each day as a UTF-8 text file such as
-`2026-11-21.txt` in a folder you pick, so you can read and edit your journal
-in any text editor, with or without the app, and sync it with storage you
-already use. It needs no account, shows no ads and has no analytics.
-
-Version 1.0.0 for iPhone and iPad has been submitted to the App Store, where
-it is listed as Plain Text Journal. Android and Windows versions are in
-development and not released yet.
+Journal apps usually keep your writing in their own database or an online
+account, where only that app can read it. Plain Journal saves each day as a
+UTF-8 text file such as `2026-11-21.txt` in a folder you pick, so you can read
+and edit your journal in any text editor, with or without the app, and sync it
+with storage you already use.
 
 ## Features
 
@@ -59,23 +65,17 @@ folder you chose, and its settings stay on your device.
 
 <!-- rumdl-disable MD033 -->
 <p align="center">
-  <a href="assets/screenshots/ios-journal.png">
-    <img src="assets/screenshots/ios-journal.png" alt="Plain Journal on iPhone: today's card, the day count, streak and word count, and a list of November days with a preview of each" width="280">
+  <a href="platform/ios/assets/screenshots/journal.png">
+    <img src="platform/ios/assets/screenshots/journal.png" alt="Plain Journal on iPhone: today's card, the day count, streak and word count, and a list of November days with a preview of each" width="280">
   </a>
-  <a href="assets/screenshots/ios-new-entry.png">
-    <img src="assets/screenshots/ios-new-entry.png" alt="Plain Journal on iPhone: the entry form with the questions What happened today? and What's on your mind?, and Notes" width="280">
+  <a href="platform/ios/assets/screenshots/new-entry.png">
+    <img src="platform/ios/assets/screenshots/new-entry.png" alt="Plain Journal on iPhone: the entry form with the questions What happened today? and What's on your mind?, and Notes" width="280">
   </a>
 </p>
 <!-- rumdl-enable MD033 -->
 
 The journal list and the entry form in version 1.0.0 on iPhone, with sample
 entries.
-
-## Download
-
-| Platform | Download | Notes |
-| --- | --- | --- |
-| iOS | Not released yet | Version 1.0.0, in App Review. iPhone and iPad, iOS 17 or later. Listed as Plain Text Journal. |
 
 ## User Manual
 
@@ -93,4 +93,4 @@ address in your email app, or opens the contact page.
 ## License
 
 Plain Journal is proprietary software owned by Plain Text Office LLC; all
-rights reserved.
+rights reserved. See [LICENSE](LICENSE).
