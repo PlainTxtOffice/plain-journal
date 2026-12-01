@@ -1,5 +1,5 @@
 ---
-last_updated: 2026-11-30
+last_updated: 2026-12-01
 version: 1.1.0
 product_versions:
   windows: "0.1.0"
@@ -266,7 +266,12 @@ the top-right corner and choose **Change journal folder**. Files in the old
 folder stay where they are.
 
 A folder that belongs to a cloud app can be chosen only if that app offers its
-folders to the Android folder picker.
+folders to the Android folder picker. No account is needed.
+
+If you already have templates on this device and choose a folder that has
+templates from another device, the two sets are joined, as long as **Keep
+templates in journal folder** is on (it is at first). Where both have a
+template with the same name, the folder's one is kept.
 
 ### Writing an entry (Android)
 
@@ -289,7 +294,7 @@ To leave without saving, tap **X** and confirm **Discard entry**.
 
 If you switch to another app before saving and Android closes Plain Journal in
 the background, the entry is not lost. The next time you open the app, the form
-opens again with what you had written.
+opens again with what you had written, including the template you were using.
 
 #### Templates (Android)
 
@@ -319,7 +324,12 @@ you have already typed is kept.
 **Keep templates in journal folder** is on at first. Your templates are always
 saved on the device; with this on they are also saved as
 `journal-templates.txt` in your journal folder, so your other devices running
-Plain Journal show the same templates.
+Plain Journal show the same templates. Turn it off to keep them on this device
+only; the file in the folder is then left as it is. If `journal-templates.txt`
+can't be read (for example, it was saved in another text encoding, or is not
+downloaded to this device yet), the app tells you and never replaces it; your
+templates on this device stay as they are and are joined with the folder's
+once the file can be read again.
 
 #### Writing more than once a day (Android)
 
@@ -408,6 +418,8 @@ Tap **⋮ › Send feedback** to report a bug or request a feature.
   version, Android version and device model. Your journal entries, file names
   and journal folder are never added.
 - **Open contact form** opens the Plain Text Office contact page in your
+  browser.
+- **Privacy policy** opens the Plain Text Office privacy policy in your
   browser.
 
 Nothing is sent until you send it yourself.

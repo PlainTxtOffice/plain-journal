@@ -1,11 +1,8 @@
----
-last_updated: 2026-11-30
----
-
+<!-- last_updated: 2026-12-01 -->
 <!-- Authoring guidance: dev-docs/specs/README_SPEC.instructions.md -->
 <!-- rumdl-disable MD033 MD041 -->
 <p align="center">
-  <img src="assets/icons/plain-journal.svg" alt="Plain Journal icon" width="96">
+  <img src="assets/icons/icon-github-readme.svg" alt="Plain Journal icon: an ivory journal with a folded page, three writing lines and a copper bookmark, on teal" width="96">
 </p>
 
 <h1 align="center">Plain Journal</h1>
