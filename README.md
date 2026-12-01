@@ -18,6 +18,7 @@
 </p>
 
 <p align="center">
+  <a href="#download">Download</a> ·
   <a href="docs/USER_MANUAL.md">User manual</a> ·
   <a href="https://plaintxtoffice.com/apps/plain-journal/">Website</a>
 </p>
@@ -76,6 +77,10 @@ folder you chose, and its settings stay on your device.
 
 The journal list and the entry form in version 1.0.0 on iPhone, with sample
 entries.
+
+## Download
+
+Plain Journal is in development and has no public download yet.
 
 ## User Manual
 
