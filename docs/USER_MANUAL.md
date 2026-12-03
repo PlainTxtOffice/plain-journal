@@ -1,10 +1,10 @@
 ---
-last_updated: 2026-12-01
+last_updated: 2026-12-03
 version: 1.1.0
 product_versions:
   windows: "0.1.0"
-  ios: "1.0.0"
-  android: "1.0.0"
+  ios: "1.0.1"
+  android: "1.0.1"
 ---
 
 # Plain Journal User Manual
@@ -15,8 +15,8 @@ any text editor, with or without the app.
 
 This manual has a part for each platform:
 
-- [iPhone and iPad](#iphone-and-ipad), version 1.0.0
-- [Android](#android), version 1.0.0
+- [iPhone and iPad](#iphone-and-ipad), version 1.0.1
+- [Android](#android), version 1.0.1
 - [Windows](#windows), version 0.1.0
 
 The apps differ where the platforms do, and Windows is an earlier version: it
@@ -53,6 +53,11 @@ Plain Journal reaches Dropbox through the iPhone's Files app.
 1. If there's no **journal** folder yet, create one (the folder-with-plus icon,
    or long-press empty space › **New Folder**) and name it `journal`.
 1. Open **journal** and tap **Open**.
+
+If you tap the **pencil** button, or
+**⋯ › Write for another day**, before a folder is chosen, a message says there
+is no journal folder yet. Tap **Choose journal folder** there, and your entry
+opens once you have chosen one.
 
 If you already have templates on this device and choose a folder that has
 templates from another device, the two sets are joined, as long as
@@ -184,8 +189,10 @@ it.
 
 Swipe left on a day and tap **Delete**, or use **⋯ › Delete** inside a day. This
 deletes the whole `YYYY-MM-DD.txt` file from your journal folder, including
-every entry in it. Dropbox usually keeps deleted files for a while, so you may
-be able to restore one from dropbox.com.
+every entry in it. Deleting a day also
+deletes its numbered copies, such as `2026-10-16_1.txt`, and the confirmation
+says so. Dropbox usually keeps deleted files for a while, so you may be able to
+restore one from dropbox.com.
 
 ### What the files look like (iPhone and iPad)
 
@@ -213,8 +220,16 @@ Evening: finished the chapter.
 - You can edit these files yourself. Text without any headings shows up in the
   app as Notes. So does a question the app doesn't know, for example one from a
   template that exists only on another device.
-- Other files in the folder (anything not named like `2026-10-16.txt`) are
-  ignored and never touched, except `journal-templates.txt`.
+- A numbered copy beside a day's file,
+  such as `2026-10-16_1.txt`, is read as part of that day. Sync apps and other
+  devices sometimes leave one when two devices change the same file, and you can
+  make one yourself. Its entries show after those of the day's own file, `_1`
+  before `_2`, and count toward the day's entries and words, the streak and
+  search. The app never writes to a numbered copy: new entries still go to
+  `2026-10-16.txt`.
+- Other files in the folder (anything not named like `2026-10-16.txt`, or like
+  `2026-10-16_1.txt`) are ignored and never touched, except
+  `journal-templates.txt`.
 
 `journal-templates.txt` holds your templates when
 **Keep templates in journal folder** is on:
@@ -260,6 +275,10 @@ Nothing is sent until you send it yourself.
 1. In the folder picker, open the folder for your journal, such as
    **Documents**, then open or create a **journal** folder inside it.
 1. Tap **Use this folder**, then **Allow**.
+
+If you tap **Write today**, or **⋮ › Write for another day**, before a folder is
+chosen, a message says there is no journal folder yet. Tap
+**Choose journal folder** there, and your entry opens once you have chosen one.
 
 The app remembers this folder. To use a different folder later, tap **⋮** in
 the top-right corner and choose **Change journal folder**. Files in the old

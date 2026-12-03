@@ -103,8 +103,8 @@ entries.
 
 | Platform | Download | Notes |
 | --- | --- | --- |
-| Android | [Google Play](https://play.google.com/store/apps/details?id=com.plaintxtoffice.plainjournal) | Version 1.0.0, listed as Plain Text Journal. Requires Android 8.0 or later. |
-| iOS | [App Store](https://apps.apple.com/app/id6840844020) | Version 1.0.0, listed as Plain Text Journal. Requires iOS 17 or later on iPhone or iPad. |
+| Android | [Google Play](https://play.google.com/store/apps/details?id=com.plaintxtoffice.plainjournal) | Version 1.0.1, listed as Plain Text Journal. Requires Android 8.0 or later. |
+| iOS | [App Store](https://apps.apple.com/app/id6840844020) | Version 1.0.1, listed as Plain Text Journal. Requires iOS 17 or later on iPhone or iPad. |
 
 ## User Manual
 
