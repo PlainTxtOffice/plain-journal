@@ -104,7 +104,7 @@ entries.
 | Platform | Download | Notes |
 | --- | --- | --- |
 | Android | [Google Play](https://play.google.com/store/apps/details?id=com.plaintxtoffice.plainjournal) | Version 1.0.2, listed as PlainTextJournal. Requires Android 8.0 or later. |
-| iOS | [App Store](https://apps.apple.com/app/id6840844020) | Version 1.0.2, listed as PlainTextJournal. Requires iOS 17 or later on iPhone or iPad. |
+| iOS | [App Store](https://apps.apple.com/app/id6840844020) | Version 1.1.0, listed as PlainTextJournal. Requires iOS 17 or later on iPhone or iPad. |
 
 ## User Manual
 
@@ -115,10 +115,10 @@ and troubleshooting on each platform.
 
 Send bug reports and feature requests to
 [feedback@plaintxtoffice.com](mailto:feedback@plaintxtoffice.com) or through
-the [contact page](https://plaintxtoffice.com/contact/). In the app, use
-**Send Feedback** in the **⋯** (More) menu on iPhone and iPad, or
+the [feedback form](https://plaintxtoffice.com/feedback/). In the app, use
+**Send Feedback** on the main screen or in **Settings** on iPhone and iPad, or
 **Send feedback** in the **⋮** (More options) menu on Android. It prepares an
-email to the same address in your email app, or opens the contact page.
+email to the same address in your email app, or opens the feedback form.
 
 ## License
 
