@@ -1,11 +1,11 @@
-<!-- last_updated: 2026-12-02 -->
+<!-- last_updated: 2026-12-06 -->
 <!-- Authoring guidance: dev-docs/specs/README_SPEC.instructions.md -->
 <!-- rumdl-disable MD033 MD041 -->
 <p align="center">
-  <img src="assets/icons/icon-github-readme.svg" alt="Plain Journal icon: an ivory journal with a folded page, three writing lines and a copper bookmark, on teal" width="96">
+  <img src="assets/icons/icon-github-readme.svg" alt="PlainTextJournal icon: an ivory journal with a folded page, three writing lines and a copper bookmark, on teal" width="96">
 </p>
 
-<h1 align="center">Plain Journal</h1>
+<h1 align="center">PlainTextJournal</h1>
 
 <p align="center">
   A daily journal that keeps each day as an ordinary text file, named by its
@@ -30,7 +30,7 @@
 ## About
 
 Journal apps usually keep your writing in their own database or an online
-account, where only that app can read it. Plain Journal saves each day as a
+account, where only that app can read it. PlainTextJournal saves each day as a
 UTF-8 text file such as `2026-11-21.txt` in a folder you pick, so you can read
 and edit your journal in any text editor, with or without the app, and sync it
 with storage you already use.
@@ -72,15 +72,15 @@ folder you chose, and its settings stay on your device.
 <!-- rumdl-disable MD033 -->
 <p align="center">
   <a href="platform/ios/assets/screenshots/journal.png">
-    <img src="platform/ios/assets/screenshots/journal.png" alt="Plain Journal on iPhone: today's card, the day count, streak and word count, and a list of November days with a preview of each" width="280">
+    <img src="platform/ios/assets/screenshots/journal.png" alt="PlainTextJournal on iPhone: the app's name and today's date, today's card, the day count, streak and word count on one line, and a list of December days with a preview of each" width="280">
   </a>
   <a href="platform/ios/assets/screenshots/new-entry.png">
-    <img src="platform/ios/assets/screenshots/new-entry.png" alt="Plain Journal on iPhone: the entry form with the questions What happened today? and What's on your mind?, and Notes" width="280">
+    <img src="platform/ios/assets/screenshots/new-entry.png" alt="PlainTextJournal on iPhone: the entry form with the questions What happened today? and What's on your mind?, and Notes" width="280">
   </a>
 </p>
 <!-- rumdl-enable MD033 -->
 
-The journal list and the entry form in version 1.0.0 on iPhone, with sample
+The journal list and the entry form in version 1.0.2 on iPhone, with sample
 entries.
 
 ### Android
@@ -88,23 +88,23 @@ entries.
 <!-- rumdl-disable MD033 -->
 <p align="center">
   <a href="platform/android/assets/screenshots/journal.png">
-    <img src="platform/android/assets/screenshots/journal.png" alt="Plain Journal on Android: today's card, the day count, streak and word count, and a list of December and November days with a preview of each" width="280">
+    <img src="platform/android/assets/screenshots/journal.png" alt="PlainTextJournal on Android: the app's name and today's date, today's card, the day count, streak and word count on one line, and a list of December days with a preview of each" width="280">
   </a>
   <a href="platform/android/assets/screenshots/new-entry.png">
-    <img src="platform/android/assets/screenshots/new-entry.png" alt="Plain Journal on Android: the entry form with the questions What happened today? and What's on your mind?, and Notes" width="280">
+    <img src="platform/android/assets/screenshots/new-entry.png" alt="PlainTextJournal on Android: the entry form with the questions What happened today? and What's on your mind?, and Notes" width="280">
   </a>
 </p>
 <!-- rumdl-enable MD033 -->
 
-The journal list and the entry form in version 1.0.0 on Android, with sample
+The journal list and the entry form in version 1.0.2 on Android, with sample
 entries.
 
 ## Download
 
 | Platform | Download | Notes |
 | --- | --- | --- |
-| Android | [Google Play](https://play.google.com/store/apps/details?id=com.plaintxtoffice.plainjournal) | Version 1.0.1, listed as Plain Text Journal. Requires Android 8.0 or later. |
-| iOS | [App Store](https://apps.apple.com/app/id6840844020) | Version 1.0.1, listed as Plain Text Journal. Requires iOS 17 or later on iPhone or iPad. |
+| Android | [Google Play](https://play.google.com/store/apps/details?id=com.plaintxtoffice.plainjournal) | Version 1.0.2, listed as PlainTextJournal. Requires Android 8.0 or later. |
+| iOS | [App Store](https://apps.apple.com/app/id6840844020) | Version 1.0.2, listed as PlainTextJournal. Requires iOS 17 or later on iPhone or iPad. |
 
 ## User Manual
 
@@ -122,5 +122,5 @@ email to the same address in your email app, or opens the contact page.
 
 ## License
 
-Plain Journal is proprietary software owned by Plain Text Office LLC; all
+PlainTextJournal is proprietary software owned by Plain Text Office LLC; all
 rights reserved. See [LICENSE](LICENSE).

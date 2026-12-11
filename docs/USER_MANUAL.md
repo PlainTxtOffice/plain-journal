@@ -1,28 +1,28 @@
 ---
-last_updated: 2026-12-03
+last_updated: 2026-12-11
 version: 1.1.0
 product_versions:
   windows: "0.1.0"
-  ios: "1.0.1"
-  android: "1.0.1"
+  ios: "1.1.0"
+  android: "1.1.0"
 ---
 
-# Plain Journal User Manual
+# PlainTextJournal User Manual
 
-Plain Journal saves your writing as ordinary UTF-8 text files in a folder you
+PlainTextJournal saves your writing as ordinary UTF-8 text files in a folder you
 choose, one file for each day. You can open those files on any device or in
 any text editor, with or without the app.
 
 This manual has a part for each platform:
 
-- [iPhone and iPad](#iphone-and-ipad), version 1.0.1
-- [Android](#android), version 1.0.1
+- [iPhone and iPad](#iphone-and-ipad), version 1.1.0
+- [Android](#android), version 1.1.0
 - [Windows](#windows), version 0.1.0
 
 The apps differ where the platforms do, and Windows is an earlier version: it
 asks **What did you learn today?** and **What did you fail at today?** and has
-no templates yet. Plain Journal for iPhone and iPad still shows entries written
-with those two questions under them.
+no templates yet. PlainTextJournal for iPhone and iPad still shows entries
+written with those two questions under them.
 
 ## iPhone and iPad
 
@@ -32,14 +32,14 @@ You can keep your journal in any folder the Files app shows:
 
 - **iCloud Drive**: syncs to your other Apple devices.
 - **On My iPhone** (On My iPad): stays on this device only. A folder inside
-  **On My iPhone › Plain Journal** is deleted if you delete the app, so choose
-  or create your folder elsewhere in On My iPhone, or keep a copy.
+  **On My iPhone › PlainTextJournal** is deleted if you delete the app, so
+  choose or create your folder elsewhere in On My iPhone, or keep a copy.
 - **Dropbox** or another service: syncs wherever that service does. Set it up
   first as described below.
 
 #### Turn on Dropbox in Files (one time, Dropbox only) (iPhone and iPad)
 
-Plain Journal reaches Dropbox through the iPhone's Files app.
+PlainTextJournal reaches Dropbox through the iPhone's Files app.
 
 1. Install the Dropbox app and sign in.
 1. Open the **Files** app, tap **Browse**, then **⋯ › Edit**.
@@ -47,7 +47,7 @@ Plain Journal reaches Dropbox through the iPhone's Files app.
 
 #### Choose your journal folder (iPhone and iPad)
 
-1. Open Plain Journal and tap **Choose journal folder**.
+1. Open PlainTextJournal and tap **Choose journal folder**.
 1. Go to the place you want, for example **Dropbox › documents**,
    **iCloud Drive**, or **On My iPhone**.
 1. If there's no **journal** folder yet, create one (the folder-with-plus icon,
@@ -67,8 +67,9 @@ template with the same name, the folder's one is kept.
 The app remembers this folder. You won't be asked again unless the folder is
 moved, renamed, or deleted.
 
-To use a different folder later, tap **⋯** in the top-right corner and choose
-**Change journal folder**. Files in the old folder stay where they are.
+To use a different folder later, tap the **gear** button in the top-right corner
+to open **Settings**, and tap **Change journal folder**. Files in the old folder
+stay where they are.
 
 ### Writing an entry (iPhone and iPad)
 
@@ -90,8 +91,8 @@ To use a different folder later, tap **⋯** in the top-right corner and choose
 
 To leave without saving, tap **Cancel** and confirm **Discard entry**.
 
-If you switch to another app before saving and iOS closes Plain Journal in the
-background, the entry is not lost. The next time you open the app, the form
+If you switch to another app before saving and iOS closes PlainTextJournal in
+the background, the entry is not lost. The next time you open the app, the form
 opens again with what you had written, including the template you were using. On
 iPad, each window keeps its own unsaved entry, and an unsaved entry only ever
 opens in one window at a time.
@@ -124,12 +125,12 @@ you have already typed is kept.
 
 **Keep templates in journal folder** is on at first. Your templates are always
 saved on the device; with this on they are also saved as `journal-templates.txt`
-in your journal folder, so your other devices running Plain Journal for iPhone
-or iPad show the same templates. Turn it off to keep them on this device only;
-the file in the folder is then left as it is. If `journal-templates.txt` can't
-be read (for example, it was saved in another text encoding), the app tells you
-and never replaces it; your templates on this device stay as they are and are
-joined with the folder's once the file can be read again.
+in your journal folder, so your other devices running PlainTextJournal for
+iPhone or iPad show the same templates. Turn it off to keep them on this device
+only; the file in the folder is then left as it is. If `journal-templates.txt`
+can't be read (for example, it was saved in another text encoding), the app
+tells you and never replaces it; your templates on this device stay as they are
+and are joined with the folder's once the file can be read again.
 
 Entries written before templates were added, with **What did you learn today?**
 and **What did you fail at today?**, are still shown under those questions.
@@ -156,9 +157,9 @@ AM, today's card and the entry form still show the previous day, and the entry
 is saved to that day's file. The form shows a note when this happens, and you
 can change the **Day** at the top if you meant the new calendar date.
 
-To change when a new day begins, tap **⋯ › New day starts at** and choose
-Midnight through 6 AM. Choose **Midnight** to have entries always go to the
-calendar date.
+To change when a new day begins, tap the **gear** button, then
+**New day starts at**, and choose Midnight through 6 AM. Choose **Midnight** to
+have entries always go to the calendar date.
 
 ### Reading your journal (iPhone and iPad)
 
@@ -248,30 +249,42 @@ What did I finish?
 | Problem | What to do |
 | --- | --- |
 | Dropbox isn't listed when choosing a folder | Turn it on in the Files app (see setup above) and make sure the Dropbox app is signed in. |
-| "Your journal folder could not be reopened" | The folder was moved, renamed, or deleted. Tap **⋯ › Change journal folder** and choose it again. |
+| "Your journal folder could not be reopened" | The folder was moved, renamed, or deleted. Tap the **gear** button, then **Change journal folder**, and choose it again. |
 | "Could not save this entry" | Your text stays in the form. Check that you're online (Dropbox may need to download the day's file first), then tap **Save** again. |
 | "Some files could not be read" | Those files aren't plain UTF-8 text. They're left untouched; open them in a text editor and re-save them as UTF-8. |
 | A change made on your computer isn't showing | Pull down on the list to refresh. Dropbox can take a moment to sync. |
 
 ### Sending feedback (iPhone and iPad)
 
-Tap **⋯ › Send Feedback** to report a bug or request a feature.
+Tap **Send Feedback** at the bottom of the main screen to report a bug or
+request a feature. The same screen opens from **Settings › Send Feedback** and
+from **Settings › About › Send Feedback**.
 
-- **Report a bug** and **Request a feature** open a draft email to
+- **Report a Bug** and **Request a Feature** open a draft email to
   <feedback@plaintxtoffice.com> in your email app. The draft includes the app
   version, iOS version and device model. Your journal entries, file names and
   journal folder are never added.
-- **Open contact form** opens the Plain Text Office contact page in your
+- **Use the Web Form** opens the Plain Text Office feedback form in your
   browser, for when no email app is set up.
-- **Privacy Policy** opens the Plain Text Office privacy policy in your browser.
+- **Privacy Policy** opens PlainTextJournal's privacy policy in your browser.
 
 Nothing is sent until you send it yourself.
+
+### Settings and About (iPhone and iPad)
+
+Tap the **gear** button in the top-right corner of the main screen to open
+**Settings**. It shows your journal folder with **Change journal folder**, the
+**New day starts at** choice, **Send Feedback**, and **About**.
+
+**About** shows the app's version and build number, and opens the app's
+**Website**, **Privacy Policy**, **Terms of Service** and **User Manual** in
+your browser.
 
 ## Android
 
 ### First-time setup (Android)
 
-1. Open Plain Journal and tap **Choose journal folder**.
+1. Open PlainTextJournal and tap **Choose journal folder**.
 1. In the folder picker, open the folder for your journal, such as
    **Documents**, then open or create a **journal** folder inside it.
 1. Tap **Use this folder**, then **Allow**.
@@ -280,8 +293,9 @@ If you tap **Write today**, or **⋮ › Write for another day**, before a folde
 chosen, a message says there is no journal folder yet. Tap
 **Choose journal folder** there, and your entry opens once you have chosen one.
 
-The app remembers this folder. To use a different folder later, tap **⋮** in
-the top-right corner and choose **Change journal folder**. Files in the old
+The app remembers this folder. To use a different folder later, tap the
+**Settings** button (the gear) in the top-right corner and choose
+**Change Journal Folder**. Files in the old
 folder stay where they are.
 
 A folder that belongs to a cloud app can be chosen only if that app offers its
@@ -311,9 +325,10 @@ template with the same name, the folder's one is kept.
 
 To leave without saving, tap **X** and confirm **Discard entry**.
 
-If you switch to another app before saving and Android closes Plain Journal in
-the background, the entry is not lost. The next time you open the app, the form
-opens again with what you had written, including the template you were using.
+If you switch to another app before saving and Android closes PlainTextJournal
+in the background, the entry is not lost. The next time you open the app, the
+form opens again with what you had written, including the template you were
+using.
 
 #### Templates (Android)
 
@@ -341,14 +356,14 @@ under **Day**, so you can pick a different template for just that entry. What
 you have already typed is kept.
 
 **Keep templates in journal folder** is on at first. Your templates are always
-saved on the device; with this on they are also saved as
-`journal-templates.txt` in your journal folder, so your other devices running
-Plain Journal show the same templates. Turn it off to keep them on this device
-only; the file in the folder is then left as it is. If `journal-templates.txt`
-can't be read (for example, it was saved in another text encoding, or is not
-downloaded to this device yet), the app tells you and never replaces it; your
-templates on this device stay as they are and are joined with the folder's
-once the file can be read again.
+saved on the device; with this on they are also saved as `journal-templates.txt`
+in your journal folder, so your other devices running PlainTextJournal show the
+same templates. Turn it off to keep them on this device only; the file in the
+folder is then left as it is. If `journal-templates.txt` can't be read (for
+example, it was saved in another text encoding, or is not downloaded to this
+device yet), the app tells you and never replaces it; your templates on this
+device stay as they are and are joined with the folder's once the file can be
+read again.
 
 #### Writing more than once a day (Android)
 
@@ -366,7 +381,7 @@ Future dates can't be chosen.
 
 By default, a new journal day doesn't begin until **4 AM**. If you write at
 1 AM, the entry is saved to the previous day, and the form says so. To change
-when a new day begins, tap **⋮ › New day starts at** and choose Midnight
+when a new day begins, tap **Settings › New Day Starts At** and choose Midnight
 through 6 AM.
 
 ### Reading your journal (Android)
@@ -400,7 +415,7 @@ including every entry in it.
 
 ### What the files look like (Android)
 
-The files are the same as those written by Plain Journal for iPhone and iPad:
+The files are the same as those written by PlainTextJournal for iPhone and iPad:
 
 ```text
 What happened today?
@@ -423,25 +438,41 @@ Evening: finished the chapter.
 
 | Problem | What to do |
 | --- | --- |
-| "Your journal folder could not be reopened" | The folder was moved, deleted, or access was removed. Tap **⋮ › Change journal folder** and choose it again. |
+| "Your journal folder could not be reopened" | The folder was moved, deleted, or access was removed. Tap **Settings › Change Journal Folder** and choose it again. |
 | "Could not save this entry" | Your text stays in the form and the day's file is unchanged. If the folder belongs to a cloud app, check that you're online, then tap **Save** again. |
 | "Some files could not be read" | Those files are not UTF-8 text, or are not downloaded to this device yet. They're left untouched. |
 | A change made elsewhere isn't showing | Pull down on the list to refresh. |
 
 ### Sending feedback (Android)
 
-Tap **⋮ › Send feedback** to report a bug or request a feature.
+**Send Feedback** is in three places: the **Send Feedback** button at the end
+of the home screen, the **Send Feedback** row in Settings, and the **Send
+Feedback** row in About. The **⋮** menu on the home screen also has it.
 
-- **Report a bug** and **Request a feature** open a draft email to
+- **Report a Bug** and **Request a Feature** open a draft email to
   <feedback@plaintxtoffice.com> in your email app. The draft includes the app
   version, Android version and device model. Your journal entries, file names
   and journal folder are never added.
-- **Open contact form** opens the Plain Text Office contact page in your
-  browser.
-- **Privacy policy** opens the Plain Text Office privacy policy in your
+- **Use the Web Form** opens the Plain Text Office feedback form in your
+  browser. No email app is needed.
+- **Privacy Policy** opens the PlainTextJournal privacy policy in your
   browser.
 
 Nothing is sent until you send it yourself.
+
+### Settings and About (Android)
+
+Tap the **Settings** button (the gear) at the top of the home screen. Settings
+holds:
+
+- **Change Journal Folder**, which shows the folder in use.
+- **New Day Starts At**, which sets when a new journal day begins.
+- **Send Feedback**.
+- **About**, the last row.
+
+**About** shows the app icon, the app name, and the version and build number.
+Below them are links to the PlainTextJournal **Website**, **Privacy Policy**,
+**Terms of Service** and **User Manual**, then **Send Feedback**.
 
 ## Windows
 
@@ -449,7 +480,7 @@ Nothing is sent until you send it yourself.
 
 1. Install and sign in to Dropbox for Windows if you want the journal to sync
    with Dropbox.
-1. Open Plain Journal.
+1. Open PlainTextJournal.
 1. Select **Choose journal folder**.
 1. Open your desired folder, such as `Dropbox\documents\journal`, and choose
    **Select Folder**.
@@ -470,10 +501,10 @@ and select **Open**. Future dates cannot be selected.
 Writing more than once on the same day adds each entry below the previous
 entries. Earlier text is not replaced.
 
-Plain Journal coordinates file access between its running Windows instances and
-atomically replaces an updated page. Dropbox and similar desktop clients expose
-their synchronized files through the normal Windows filesystem; allow them to
-finish synchronizing before editing the same day on another device.
+PlainTextJournal coordinates file access between its running Windows instances
+and atomically replaces an updated page. Dropbox and similar desktop clients
+expose their synchronized files through the normal Windows filesystem; allow
+them to finish synchronizing before editing the same day on another device.
 
 ### Read and search (Windows)
 
@@ -497,8 +528,8 @@ entry.
 
 ### Refresh external changes (Windows)
 
-Select **Refresh** after changing files in another program. Plain Journal also
-reloads the selected folder whenever its window becomes active.
+Select **Refresh** after changing files in another program. PlainTextJournal
+also reloads the selected folder whenever its window becomes active.
 
 ### File format (Windows)
 
